@@ -11,3 +11,7 @@ docs/
   design/        Design document, ER, UML, API and UI designs
   testing/       Test plans and the test report
 ```
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the branch, pull request and merge workflow.
